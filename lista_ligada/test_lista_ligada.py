@@ -59,6 +59,7 @@ def test_obter_lista_vazia():
 
 def test_inserir(lista):
     assert lista.inserir(0, 1) is True
+    assert lista.tamanho == 5
     assert str(lista) == "1 -> 40 -> 30 -> 20 -> 10 -> null"
 
 
